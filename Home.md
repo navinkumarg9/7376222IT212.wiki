@@ -42,4 +42,12 @@ Express ...
 ![Screenshot 2023-12-10 160314](https://github.com/navinkumarg9/7376222IT212/assets/153415986/9cbe990b-14e1-4549-b5ed-5700971d0f2c)
 
 
+GIT
+
+I have installed the GIT in my computer the screenshot is given below..
+
+![Screenshot 2023-12-10 163243](https://github.com/navinkumarg9/7376222IT212/assets/153415986/6eff4c26-e958-408c-aa07-add437b14682)
+
+
+
 
