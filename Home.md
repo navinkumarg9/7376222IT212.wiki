@@ -48,6 +48,13 @@ I have installed the GIT in my computer the screenshot is given below..
 
 ![Screenshot 2023-12-10 163243](https://github.com/navinkumarg9/7376222IT212/assets/153415986/6eff4c26-e958-408c-aa07-add437b14682)
 
+MongoDB....
+
+I have downloaded the mongoDB and installed
+
+![Screenshot 2023-12-11 092951](https://github.com/navinkumarg9/7376222IT212/assets/153415986/29ede81d-3d83-461c-9f0e-eb2b39e4dcd7)
+ 
+
 
 
 
