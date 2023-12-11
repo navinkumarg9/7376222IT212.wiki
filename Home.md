@@ -41,6 +41,12 @@ Express ...
 ![Screenshot 2023-12-10 160257](https://github.com/navinkumarg9/7376222IT212/assets/153415986/67b5236a-0964-42d7-b142-783ca5b3cc24)
 ![Screenshot 2023-12-10 160314](https://github.com/navinkumarg9/7376222IT212/assets/153415986/9cbe990b-14e1-4549-b5ed-5700971d0f2c)
 
+Assignment 1
+
+![Screenshot 2023-12-11 100314](https://github.com/navinkumarg9/7376222IT212/assets/153415986/203f3152-1791-4661-8763-20061f2e9a08)
+
+![Screenshot 2023-12-11 100303](https://github.com/navinkumarg9/7376222IT212/assets/153415986/752881c1-afa4-48c6-99a3-ba5878cdbbb2)
+
 
 GIT
 
