@@ -59,6 +59,54 @@ MongoDB....
 I have downloaded the mongoDB and installed
 
 ![Screenshot 2023-12-11 092951](https://github.com/navinkumarg9/7376222IT212/assets/153415986/29ede81d-3d83-461c-9f0e-eb2b39e4dcd7)
+
+-> I have created one file called 7376222IT212 by using use command.
+
+![Screenshot 2023-12-11 102547](https://github.com/navinkumarg9/7376222IT212/assets/153415986/a69af4a4-7fe3-4540-87e9-aa8fcc13318a)
+
+![Screenshot 2023-12-11 103412](https://github.com/navinkumarg9/7376222IT212/assets/153415986/166e2128-e7d6-475a-a17c-c2291f4813b8)
+
+-> imported the datas into the documents 
+
+![Screenshot 2023-12-11 104655](https://github.com/navinkumarg9/7376222IT212/assets/153415986/69646bbc-0f55-4680-9068-32c39e054d89)
+
+-> created a new folder called nodejs-express-mongodb.
+
+![Screenshot 2023-12-11 115635](https://github.com/navinkumarg9/7376222IT212/assets/153415986/3ddae875-80b4-49c6-b226-dea8e5f2061e)
+
+-> then installed using npm install command.
+
+![Screenshot 2023-12-11 115833](https://github.com/navinkumarg9/7376222IT212/assets/153415986/53c54135-0dcc-428a-9f94-2601abe62f1d)
+
+-> then i created a one js file in that folder. and put a code.
+
+![Screenshot 2023-12-11 120612](https://github.com/navinkumarg9/7376222IT212/assets/153415986/1591672e-fc39-4cdd-b961-997337dfbbd3)
+
+-> run the file by node server.js.
+
+![Screenshot 2023-12-11 121400](https://github.com/navinkumarg9/7376222IT212/assets/153415986/aaa07a12-e68b-4a60-8258-4c3c3d210ac8)
+
+![image](https://github.com/navinkumarg9/7376222IT212/assets/153415986/24f09eb9-241b-48d5-af2e-71adf8fa8878)
+
+-> connected to the database successfully.
+![Screenshot 2023-12-11 145247](https://github.com/navinkumarg9/7376222IT212/assets/153415986/77d74552-29ca-4eaa-b944-2af7b6b72b4f)
+
+-> I have to see the output in the port number 8080.
+
+![Screenshot 2023-12-11 145433](https://github.com/navinkumarg9/7376222IT212/assets/153415986/da241c0a-0cc0-49ac-9b78-1a7a30f1e5cf)
+
+![Screenshot 2023-12-11 152927](https://github.com/navinkumarg9/7376222IT212/assets/153415986/137ed8f1-beda-47b6-bd6c-44c230f34c78)
+
+![Screenshot 2023-12-11 153312](https://github.com/navinkumarg9/7376222IT212/assets/153415986/490e656a-0782-4a83-b890-bd9e1ad6fd7a)
+
+-> mongodb tutorial output. 
+
+![Screenshot 2023-12-11 153329](https://github.com/navinkumarg9/7376222IT212/assets/153415986/6cdd659f-0b19-445f-9a46-52e48199d085)
+ 
+
+  
+
+
  
 
 
